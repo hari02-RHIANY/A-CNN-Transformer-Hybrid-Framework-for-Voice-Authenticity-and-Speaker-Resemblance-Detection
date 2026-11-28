@@ -1,0 +1,17 @@
+authenticity,speaker,correct,total,accuracy
+human_imitation,Abdulkalam,19,31,61.29032258064516
+human_imitation,Kalaignar,5,32,15.625
+human_imitation,Kamal,25,36,69.44444444444444
+human_imitation,MGR,14,36,38.88888888888889
+human_imitation,Raghuvaran,0,29,0.0
+human_imitation,Rajini,8,34,23.52941176470588
+human_imitation,Sivaji,0,33,0.0
+human_imitation,Vijaykanth,15,32,46.875
+ai_generated,Abdulkalam,35,35,100.0
+ai_generated,Kalaignar,32,34,94.11764705882352
+ai_generated,Kamal,37,37,100.0
+ai_generated,MGR,16,35,45.714285714285715
+ai_generated,Raghuvaran,31,33,93.93939393939394
+ai_generated,Rajini,33,34,97.05882352941177
+ai_generated,Sivaji,33,33,100.0
+ai_generated,Vijaykanth,34,34,100.0
